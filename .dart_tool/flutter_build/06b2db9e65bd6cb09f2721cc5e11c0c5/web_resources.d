@@ -1,0 +1,1 @@
+:  /Users/viananth/work/MyCoding/Vibecoding/moneySpliter/poker_ui_flutter/web/index.html
