@@ -17,7 +17,7 @@ flutter run -d chrome
 
 ## Run the backend API (required for game ID + server calculations)
 ```
-python3 /Users/viananth/work/MyCoding/Vibecoding/moneySpliter/poker_money_api.py
+python3 moneySpliter/poker_money_api.py
 ```
 
 ## Build static web
